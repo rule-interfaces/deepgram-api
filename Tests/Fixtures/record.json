@@ -1,0 +1,773 @@
+{
+  "calls": {
+    "DELETE /v1/projects/{project_id}": "v1.project(_:).delete",
+    "DELETE /v1/projects/{project_id}/agent-variables/{variable_id}": "v1.project(_:).variable(_:).delete",
+    "DELETE /v1/projects/{project_id}/agents/{agent_id}": "v1.project(_:).agent(_:).delete",
+    "DELETE /v1/projects/{project_id}/invites/{email}": "v1.project(_:).invite(_:).delete",
+    "DELETE /v1/projects/{project_id}/keys/{key_id}": "v1.project(_:).key(_:).delete",
+    "DELETE /v1/projects/{project_id}/leave": "v1.project(_:).leave.delete",
+    "DELETE /v1/projects/{project_id}/members/{member_id}": "v1.project(_:).member(_:).delete",
+    "DELETE /v1/projects/{project_id}/self-hosted/distribution/credentials/{distribution_credentials_id}": "v1.project(_:).selfHosted.distribution.credential(_:).delete",
+    "GET /v1/agent/settings/think/models": "v1.agent.settings.think.models.list",
+    "GET /v1/models": "v1.models.list",
+    "GET /v1/models/{model_id}": "v1.model(_:).get",
+    "GET /v1/projects": "v1.projects.list",
+    "GET /v1/projects/{project_id}": "v1.project(_:).get",
+    "GET /v1/projects/{project_id}/agent-variables": "v1.project(_:).agentVariables.list",
+    "GET /v1/projects/{project_id}/agent-variables/{variable_id}": "v1.project(_:).variable(_:).get",
+    "GET /v1/projects/{project_id}/agents": "v1.project(_:).agents.list",
+    "GET /v1/projects/{project_id}/agents/{agent_id}": "v1.project(_:).agent(_:).get",
+    "GET /v1/projects/{project_id}/balances": "v1.project(_:).balances.list",
+    "GET /v1/projects/{project_id}/balances/{balance_id}": "v1.project(_:).balance(_:).get",
+    "GET /v1/projects/{project_id}/billing/breakdown": "v1.project(_:).billing.breakdown.get",
+    "GET /v1/projects/{project_id}/billing/fields": "v1.project(_:).billing.fields.list",
+    "GET /v1/projects/{project_id}/invites": "v1.project(_:).invites.list",
+    "GET /v1/projects/{project_id}/keys": "v1.project(_:).keys.list",
+    "GET /v1/projects/{project_id}/keys/{key_id}": "v1.project(_:).key(_:).get",
+    "GET /v1/projects/{project_id}/members": "v1.project(_:).members.list",
+    "GET /v1/projects/{project_id}/members/{member_id}/scopes": "v1.project(_:).member(_:).scopes.list",
+    "GET /v1/projects/{project_id}/models": "v1.project(_:).models.list",
+    "GET /v1/projects/{project_id}/models/{model_id}": "v1.project(_:).model(_:).get",
+    "GET /v1/projects/{project_id}/purchases": "v1.project(_:).purchases.list",
+    "GET /v1/projects/{project_id}/requests": "v1.project(_:).requests.list",
+    "GET /v1/projects/{project_id}/requests/{request_id}": "v1.project(_:).request(_:).get",
+    "GET /v1/projects/{project_id}/self-hosted/distribution/credentials": "v1.project(_:).selfHosted.distribution.credentials.list",
+    "GET /v1/projects/{project_id}/self-hosted/distribution/credentials/{distribution_credentials_id}": "v1.project(_:).selfHosted.distribution.credential(_:).get",
+    "GET /v1/projects/{project_id}/usage": "v1.project(_:).usage.get",
+    "GET /v1/projects/{project_id}/usage/breakdown": "v1.project(_:).usage.breakdown.get",
+    "GET /v1/projects/{project_id}/usage/fields": "v1.project(_:).usage.fields.list",
+    "PATCH /v1/projects/{project_id}": "v1.project(_:).update",
+    "PATCH /v1/projects/{project_id}/agent-variables/{variable_id}": "v1.project(_:).variable(_:).update",
+    "POST /v1/auth/grant": "v1.auth.grant.create",
+    "POST /v1/listen": "v1.listen.transcribeURL",
+    "POST /v1/listen#Content-Type=application/octet-stream": "v1.listen.transcribeFile",
+    "POST /v1/projects/{project_id}/agent-variables": "v1.project(_:).agentVariables.create",
+    "POST /v1/projects/{project_id}/agents": "v1.project(_:).agents.create",
+    "POST /v1/projects/{project_id}/invites": "v1.project(_:).invites.create",
+    "POST /v1/projects/{project_id}/keys": "v1.project(_:).keys.create",
+    "POST /v1/projects/{project_id}/self-hosted/distribution/credentials": "v1.project(_:).selfHosted.distribution.credentials.create",
+    "POST /v1/read": "v1.read.analyze",
+    "POST /v1/speak": "v1.speak.generate",
+    "POST /v2/speak": "v2.speak.generate",
+    "PUT /v1/projects/{project_id}/agents/{agent_id}": "v1.project(_:).agent(_:).update",
+    "PUT /v1/projects/{project_id}/members/{member_id}/scopes": "v1.project(_:).member(_:).scopes.update"
+  },
+  "cases": {
+    "Deepgram.API.V1.Listen.Request.TranscribeFileQuery.CallbackMethod": {
+      "POST": "post",
+      "PUT": "put"
+    },
+    "Deepgram.API.V1.Listen.Request.TranscribeFileQuery.CustomIntentMode": {
+      "extended": "extended",
+      "strict": "strict"
+    },
+    "Deepgram.API.V1.Listen.Request.TranscribeFileQuery.CustomTopicMode": {
+      "extended": "extended",
+      "strict": "strict"
+    },
+    "Deepgram.API.V1.Listen.Request.TranscribeFileQuery.DiarizeModel": {
+      "latest": "latest",
+      "v1": "v1",
+      "v2": "v2"
+    },
+    "Deepgram.API.V1.Listen.Request.TranscribeFileQuery.Encoding": {
+      "amr-nb": "amrNb",
+      "amr-wb": "amrWb",
+      "flac": "flac",
+      "g729": "g729",
+      "linear16": "linear16",
+      "mulaw": "mulaw",
+      "opus": "opus",
+      "speex": "speex"
+    },
+    "Deepgram.API.V1.Listen.Request.TranscribeURLQuery.CallbackMethod": {
+      "POST": "post",
+      "PUT": "put"
+    },
+    "Deepgram.API.V1.Listen.Request.TranscribeURLQuery.CustomIntentMode": {
+      "extended": "extended",
+      "strict": "strict"
+    },
+    "Deepgram.API.V1.Listen.Request.TranscribeURLQuery.CustomTopicMode": {
+      "extended": "extended",
+      "strict": "strict"
+    },
+    "Deepgram.API.V1.Listen.Request.TranscribeURLQuery.DiarizeModel": {
+      "latest": "latest",
+      "v1": "v1",
+      "v2": "v2"
+    },
+    "Deepgram.API.V1.Listen.Request.TranscribeURLQuery.Encoding": {
+      "amr-nb": "amrNb",
+      "amr-wb": "amrWb",
+      "flac": "flac",
+      "g729": "g729",
+      "linear16": "linear16",
+      "mulaw": "mulaw",
+      "opus": "opus",
+      "speex": "speex"
+    },
+    "Deepgram.API.V1.Projects.Billing.Breakdown.Request.GetQuery.Deployment": {
+      "beta": "beta",
+      "hosted": "hosted",
+      "self-hosted": "selfHosted"
+    },
+    "Deepgram.API.V1.Projects.Billing.Breakdown.Request.GetQuery.Grouping": {
+      "accessor": "accessor",
+      "deployment": "deployment",
+      "line_item": "lineItem",
+      "tags": "tags"
+    },
+    "Deepgram.API.V1.Projects.Keys.Request.ListQuery.Status": {
+      "active": "active",
+      "expired": "expired"
+    },
+    "Deepgram.API.V1.Projects.Requests.Request.ListQuery.Deployment": {
+      "beta": "beta",
+      "hosted": "hosted",
+      "self-hosted": "selfHosted"
+    },
+    "Deepgram.API.V1.Projects.Requests.Request.ListQuery.Endpoint": {
+      "agent": "agent",
+      "listen": "listen",
+      "read": "read",
+      "speak": "speak"
+    },
+    "Deepgram.API.V1.Projects.Requests.Request.ListQuery.Method": {
+      "async": "async",
+      "streaming": "streaming",
+      "sync": "sync"
+    },
+    "Deepgram.API.V1.Projects.Requests.Request.ListQuery.Status": {
+      "failed": "failed",
+      "succeeded": "succeeded"
+    },
+    "Deepgram.API.V1.Projects.SelfHosted.Distribution.Credentials.Request.CreateQuery.Provider": {
+      "quay": "quay"
+    },
+    "Deepgram.API.V1.Projects.SelfHosted.Distribution.Credentials.Request.CreateQuery.Scopes": {
+      "self-hosted:product:api": "selfHostedProductApi",
+      "self-hosted:product:billing": "selfHostedProductBilling",
+      "self-hosted:product:dgtools": "selfHostedProductDgtools",
+      "self-hosted:product:engine": "selfHostedProductEngine",
+      "self-hosted:product:hotpepper": "selfHostedProductHotpepper",
+      "self-hosted:product:license-proxy": "selfHostedProductLicenseProxy",
+      "self-hosted:product:metrics-server": "selfHostedProductMetricsServer",
+      "self-hosted:products": "selfHostedProducts"
+    },
+    "Deepgram.API.V1.Projects.Usage.Breakdown.Request.GetQuery.Deployment": {
+      "beta": "beta",
+      "hosted": "hosted",
+      "self-hosted": "selfHosted"
+    },
+    "Deepgram.API.V1.Projects.Usage.Breakdown.Request.GetQuery.Endpoint": {
+      "agent": "agent",
+      "listen": "listen",
+      "read": "read",
+      "speak": "speak"
+    },
+    "Deepgram.API.V1.Projects.Usage.Breakdown.Request.GetQuery.Grouping": {
+      "accessor": "accessor",
+      "deployment": "deployment",
+      "endpoint": "endpoint",
+      "feature_set": "featureSet",
+      "method": "method",
+      "models": "models",
+      "tags": "tags"
+    },
+    "Deepgram.API.V1.Projects.Usage.Breakdown.Request.GetQuery.Method": {
+      "async": "async",
+      "streaming": "streaming",
+      "sync": "sync"
+    },
+    "Deepgram.API.V1.Projects.Usage.Request.GetQuery.Deployment": {
+      "beta": "beta",
+      "hosted": "hosted",
+      "self-hosted": "selfHosted"
+    },
+    "Deepgram.API.V1.Projects.Usage.Request.GetQuery.Endpoint": {
+      "agent": "agent",
+      "listen": "listen",
+      "read": "read",
+      "speak": "speak"
+    },
+    "Deepgram.API.V1.Projects.Usage.Request.GetQuery.Method": {
+      "async": "async",
+      "streaming": "streaming",
+      "sync": "sync"
+    },
+    "Deepgram.API.V1.Read.Request.AnalyzeQuery.CallbackMethod": {
+      "POST": "post",
+      "PUT": "put"
+    },
+    "Deepgram.API.V1.Read.Request.AnalyzeQuery.CustomIntentMode": {
+      "extended": "extended",
+      "strict": "strict"
+    },
+    "Deepgram.API.V1.Read.Request.AnalyzeQuery.CustomTopicMode": {
+      "extended": "extended",
+      "strict": "strict"
+    },
+    "Deepgram.API.V1.Speak.Request.GenerateQuery.CallbackMethod": {
+      "POST": "post",
+      "PUT": "put"
+    },
+    "Deepgram.API.V1.Speak.Request.GenerateQuery.Model": {
+      "aura-2-agathe-fr": "aura2AgatheFr",
+      "aura-2-agustina-es": "aura2AgustinaEs",
+      "aura-2-alvaro-es": "aura2AlvaroEs",
+      "aura-2-ama-ja": "aura2AmaJa",
+      "aura-2-amalthea-en": "aura2AmaltheaEn",
+      "aura-2-andromeda-en": "aura2AndromedaEn",
+      "aura-2-antonia-es": "aura2AntoniaEs",
+      "aura-2-apollo-en": "aura2ApolloEn",
+      "aura-2-aquila-es": "aura2AquilaEs",
+      "aura-2-arcas-en": "aura2ArcasEn",
+      "aura-2-aries-en": "aura2AriesEn",
+      "aura-2-asteria-en": "aura2AsteriaEn",
+      "aura-2-athena-en": "aura2AthenaEn",
+      "aura-2-atlas-en": "aura2AtlasEn",
+      "aura-2-aurelia-de": "aura2AureliaDe",
+      "aura-2-aurora-en": "aura2AuroraEn",
+      "aura-2-beatrix-nl": "aura2BeatrixNl",
+      "aura-2-callista-en": "aura2CallistaEn",
+      "aura-2-carina-es": "aura2CarinaEs",
+      "aura-2-celeste-es": "aura2CelesteEs",
+      "aura-2-cesare-it": "aura2CesareIt",
+      "aura-2-cinzia-it": "aura2CinziaIt",
+      "aura-2-cora-en": "aura2CoraEn",
+      "aura-2-cordelia-en": "aura2CordeliaEn",
+      "aura-2-cornelia-nl": "aura2CorneliaNl",
+      "aura-2-daphne-nl": "aura2DaphneNl",
+      "aura-2-delia-en": "aura2DeliaEn",
+      "aura-2-demetra-it": "aura2DemetraIt",
+      "aura-2-diana-es": "aura2DianaEs",
+      "aura-2-dionisio-it": "aura2DionisioIt",
+      "aura-2-draco-en": "aura2DracoEn",
+      "aura-2-ebisu-ja": "aura2EbisuJa",
+      "aura-2-elara-de": "aura2ElaraDe",
+      "aura-2-electra-en": "aura2ElectraEn",
+      "aura-2-elio-it": "aura2ElioIt",
+      "aura-2-estrella-es": "aura2EstrellaEs",
+      "aura-2-fabian-de": "aura2FabianDe",
+      "aura-2-flavio-it": "aura2FlavioIt",
+      "aura-2-fujin-ja": "aura2FujinJa",
+      "aura-2-gloria-es": "aura2GloriaEs",
+      "aura-2-harmonia-en": "aura2HarmoniaEn",
+      "aura-2-hector-fr": "aura2HectorFr",
+      "aura-2-helena-en": "aura2HelenaEn",
+      "aura-2-hera-en": "aura2HeraEn",
+      "aura-2-hermes-en": "aura2HermesEn",
+      "aura-2-hestia-nl": "aura2HestiaNl",
+      "aura-2-hyperion-en": "aura2HyperionEn",
+      "aura-2-iris-en": "aura2IrisEn",
+      "aura-2-izanami-ja": "aura2IzanamiJa",
+      "aura-2-janus-en": "aura2JanusEn",
+      "aura-2-javier-es": "aura2JavierEs",
+      "aura-2-julius-de": "aura2JuliusDe",
+      "aura-2-juno-en": "aura2JunoEn",
+      "aura-2-jupiter-en": "aura2JupiterEn",
+      "aura-2-kara-de": "aura2KaraDe",
+      "aura-2-lara-de": "aura2LaraDe",
+      "aura-2-lars-nl": "aura2LarsNl",
+      "aura-2-leda-nl": "aura2LedaNl",
+      "aura-2-livia-it": "aura2LiviaIt",
+      "aura-2-luciano-es": "aura2LucianoEs",
+      "aura-2-luna-en": "aura2LunaEn",
+      "aura-2-maia-it": "aura2MaiaIt",
+      "aura-2-mars-en": "aura2MarsEn",
+      "aura-2-melia-it": "aura2MeliaIt",
+      "aura-2-minerva-en": "aura2MinervaEn",
+      "aura-2-neptune-en": "aura2NeptuneEn",
+      "aura-2-nestor-es": "aura2NestorEs",
+      "aura-2-odysseus-en": "aura2OdysseusEn",
+      "aura-2-olivia-es": "aura2OliviaEs",
+      "aura-2-ophelia-en": "aura2OpheliaEn",
+      "aura-2-orion-en": "aura2OrionEn",
+      "aura-2-orpheus-en": "aura2OrpheusEn",
+      "aura-2-pandora-en": "aura2PandoraEn",
+      "aura-2-phoebe-en": "aura2PhoebeEn",
+      "aura-2-pluto-en": "aura2PlutoEn",
+      "aura-2-rhea-nl": "aura2RheaNl",
+      "aura-2-roman-nl": "aura2RomanNl",
+      "aura-2-sander-nl": "aura2SanderNl",
+      "aura-2-saturn-en": "aura2SaturnEn",
+      "aura-2-selena-es": "aura2SelenaEs",
+      "aura-2-selene-en": "aura2SeleneEn",
+      "aura-2-silvia-es": "aura2SilviaEs",
+      "aura-2-sirio-es": "aura2SirioEs",
+      "aura-2-thalia-en": "aura2ThaliaEn",
+      "aura-2-theia-en": "aura2TheiaEn",
+      "aura-2-uzume-ja": "aura2UzumeJa",
+      "aura-2-valerio-es": "aura2ValerioEs",
+      "aura-2-vesta-en": "aura2VestaEn",
+      "aura-2-viktoria-de": "aura2ViktoriaDe",
+      "aura-2-zeus-en": "aura2ZeusEn",
+      "aura-angus-en": "auraAngusEn",
+      "aura-arcas-en": "auraArcasEn",
+      "aura-asteria-en": "auraAsteriaEn",
+      "aura-athena-en": "auraAthenaEn",
+      "aura-helios-en": "auraHeliosEn",
+      "aura-hera-en": "auraHeraEn",
+      "aura-luna-en": "auraLunaEn",
+      "aura-orion-en": "auraOrionEn",
+      "aura-orpheus-en": "auraOrpheusEn",
+      "aura-perseus-en": "auraPerseusEn",
+      "aura-stella-en": "auraStellaEn",
+      "aura-zeus-en": "auraZeusEn"
+    },
+    "Deepgram.API.V2.Speak.Request.GenerateQuery.CallbackMethod": {
+      "POST": "post",
+      "PUT": "put"
+    },
+    "Deepgram.AgentThinkModelsV1ResponseModelsItems": {
+      "object(id=openai/gpt-oss-20b,provider=groq)": "groq",
+      "object(provider=anthropic)": "anthropic",
+      "object(provider=aws_bedrock)": "awsBedrock",
+      "object(provider=deepgram)": "deepgram",
+      "object(provider=google)": "google",
+      "object(provider=nvidia)": "nvidia",
+      "object(provider=open_ai)": "openAi"
+    },
+    "Deepgram.AgentThinkModelsV1ResponseModelsItems.Anthropic.Id": {
+      "claude-3-5-haiku-latest": "claude35HaikuLatest",
+      "claude-sonnet-4-20250514": "claudeSonnet420250514"
+    },
+    "Deepgram.AgentThinkModelsV1ResponseModelsItems.Anthropic.Provider": {
+      "anthropic": "anthropic"
+    },
+    "Deepgram.AgentThinkModelsV1ResponseModelsItems.AwsBedrock.Provider": {
+      "aws_bedrock": "awsBedrock"
+    },
+    "Deepgram.AgentThinkModelsV1ResponseModelsItems.DeepgramValue.Id": {
+      "phonellm-mini-alpha-2-fp8": "phonellmMiniAlpha2Fp8",
+      "think-fast": "thinkFast"
+    },
+    "Deepgram.AgentThinkModelsV1ResponseModelsItems.DeepgramValue.Provider": {
+      "deepgram": "deepgram"
+    },
+    "Deepgram.AgentThinkModelsV1ResponseModelsItems.Google.Id": {
+      "gemini-2.0-flash": "gemini20Flash",
+      "gemini-2.0-flash-lite": "gemini20FlashLite",
+      "gemini-2.5-flash": "gemini25Flash"
+    },
+    "Deepgram.AgentThinkModelsV1ResponseModelsItems.Google.Provider": {
+      "google": "google"
+    },
+    "Deepgram.AgentThinkModelsV1ResponseModelsItems.Groq.Id": {
+      "openai/gpt-oss-20b": "openaiGptOss20B"
+    },
+    "Deepgram.AgentThinkModelsV1ResponseModelsItems.Groq.Provider": {
+      "groq": "groq"
+    },
+    "Deepgram.AgentThinkModelsV1ResponseModelsItems.Nvidia.Provider": {
+      "nvidia": "nvidia"
+    },
+    "Deepgram.AgentThinkModelsV1ResponseModelsItems.OpenAi.Id": {
+      "gpt-4.1": "gpt41",
+      "gpt-4.1-mini": "gpt41Mini",
+      "gpt-4.1-nano": "gpt41Nano",
+      "gpt-4o": "gpt4O",
+      "gpt-4o-mini": "gpt4OMini",
+      "gpt-5": "gpt5",
+      "gpt-5-mini": "gpt5Mini",
+      "gpt-5-nano": "gpt5Nano"
+    },
+    "Deepgram.AgentThinkModelsV1ResponseModelsItems.OpenAi.Provider": {
+      "open_ai": "openAi"
+    },
+    "Deepgram.ListBillingFieldsV1Response.Deployments": {
+      "beta": "beta",
+      "dedicated": "dedicated",
+      "hosted": "hosted",
+      "self-hosted": "selfHosted"
+    },
+    "Deepgram.Model": {
+      "GetModelV1Response0": "speechToTextModel",
+      "GetModelV1Response1": "textToSpeechModel"
+    },
+    "Deepgram.ReadV1Request": {
+      "ReadV1RequestText": "readV1RequestText",
+      "ReadV1RequestUrl": "readV1RequestUrl"
+    },
+    "Deepgram.TranscriptionResponse": {
+      "ListenV1AcceptedResponse": "listenV1AcceptedResponse",
+      "ListenV1Response": "listenV1Response"
+    },
+    "Deepgram.V1ListenPostParametersCustomIntentForm": {
+      "string": "text",
+      "string[]": "list"
+    },
+    "Deepgram.V1ListenPostParametersCustomTopicForm": {
+      "string": "text",
+      "string[]": "list"
+    },
+    "Deepgram.V1ListenPostParametersDetectLanguageForm": {
+      "boolean": "flag",
+      "string[]": "list"
+    },
+    "Deepgram.V1ListenPostParametersExtraForm": {
+      "string": "text",
+      "string[]": "list"
+    },
+    "Deepgram.V1ListenPostParametersKeywordsForm": {
+      "string": "text",
+      "string[]": "list"
+    },
+    "Deepgram.V1ListenPostParametersLanguageHintForm": {
+      "string": "text",
+      "string[]": "list"
+    },
+    "Deepgram.V1ListenPostParametersRedactForm": {
+      "V1ListenPostParametersRedact1": "list",
+      "string": "text"
+    },
+    "Deepgram.V1ListenPostParametersRedactForm.List": {
+      "numbers": "numbers",
+      "pci": "pci",
+      "pii": "pii"
+    },
+    "Deepgram.V1ListenPostParametersReplaceForm": {
+      "string": "text",
+      "string[]": "list"
+    },
+    "Deepgram.V1ListenPostParametersSearchForm": {
+      "string": "text",
+      "string[]": "list"
+    },
+    "Deepgram.V1ListenPostParametersSummarizeForm": {
+      "V1ListenPostParametersSummarize0": "v2",
+      "boolean": "flag"
+    },
+    "Deepgram.V1ListenPostParametersTagForm": {
+      "string": "text",
+      "string[]": "list"
+    },
+    "Deepgram.V1ReadPostParametersCustomIntentForm": {
+      "string": "text",
+      "string[]": "list"
+    },
+    "Deepgram.V1ReadPostParametersCustomTopicForm": {
+      "string": "text",
+      "string[]": "list"
+    },
+    "Deepgram.V1ReadPostParametersSummarizeForm": {
+      "V1ReadPostParametersSummarize0": "v2",
+      "boolean": "flag"
+    },
+    "Deepgram.V1ReadPostParametersTagForm": {
+      "string": "text",
+      "string[]": "list"
+    },
+    "Deepgram.V1SpeakPostParametersBitRateForm": {
+      "V1SpeakPostParametersBitRate0": "choice",
+      "number": "number",
+      "number 2": "number2"
+    },
+    "Deepgram.V1SpeakPostParametersBitRateForm.Choice": {
+      "32000": "_32000",
+      "48000": "_48000"
+    },
+    "Deepgram.V1SpeakPostParametersTagForm": {
+      "string": "text",
+      "string[]": "list"
+    },
+    "Deepgram.V2SpeakPostParametersBitRateForm": {
+      "V2SpeakPostParametersBitRate0": "choice",
+      "integer": "integer",
+      "integer 2": "integer2"
+    },
+    "Deepgram.V2SpeakPostParametersBitRateForm.Choice": {
+      "16000": "_16000",
+      "24000": "_24000",
+      "32000": "_32000",
+      "40000": "_40000",
+      "48000": "_48000",
+      "8000": "_8000"
+    },
+    "Deepgram.V2SpeakPostParametersTagForm": {
+      "string": "text",
+      "string[]": "list"
+    }
+  },
+  "nested": [
+    "Deepgram.API.V1.Auth.Grant.Request.Create",
+    "Deepgram.API.V1.Listen.Request.TranscribeFileQuery",
+    "Deepgram.API.V1.Listen.Request.TranscribeFileQuery.CallbackMethod",
+    "Deepgram.API.V1.Listen.Request.TranscribeFileQuery.CustomIntentMode",
+    "Deepgram.API.V1.Listen.Request.TranscribeFileQuery.CustomTopicMode",
+    "Deepgram.API.V1.Listen.Request.TranscribeFileQuery.DiarizeModel",
+    "Deepgram.API.V1.Listen.Request.TranscribeFileQuery.Encoding",
+    "Deepgram.API.V1.Listen.Request.TranscribeURL",
+    "Deepgram.API.V1.Listen.Request.TranscribeURLQuery",
+    "Deepgram.API.V1.Listen.Request.TranscribeURLQuery.CallbackMethod",
+    "Deepgram.API.V1.Listen.Request.TranscribeURLQuery.CustomIntentMode",
+    "Deepgram.API.V1.Listen.Request.TranscribeURLQuery.CustomTopicMode",
+    "Deepgram.API.V1.Listen.Request.TranscribeURLQuery.DiarizeModel",
+    "Deepgram.API.V1.Listen.Request.TranscribeURLQuery.Encoding",
+    "Deepgram.API.V1.Models.Request.ListQuery",
+    "Deepgram.API.V1.Projects.AgentVariables.Request.Create",
+    "Deepgram.API.V1.Projects.AgentVariables.Request.Update",
+    "Deepgram.API.V1.Projects.Agents.Request.Create",
+    "Deepgram.API.V1.Projects.Agents.Request.Update",
+    "Deepgram.API.V1.Projects.Billing.Breakdown.Request.GetQuery",
+    "Deepgram.API.V1.Projects.Billing.Breakdown.Request.GetQuery.Deployment",
+    "Deepgram.API.V1.Projects.Billing.Breakdown.Request.GetQuery.Grouping",
+    "Deepgram.API.V1.Projects.Billing.Fields.Request.ListQuery",
+    "Deepgram.API.V1.Projects.Invites.Request.Create",
+    "Deepgram.API.V1.Projects.Keys.Request.Create",
+    "Deepgram.API.V1.Projects.Keys.Request.ListQuery",
+    "Deepgram.API.V1.Projects.Keys.Request.ListQuery.Status",
+    "Deepgram.API.V1.Projects.Members.Scopes.Request.Update",
+    "Deepgram.API.V1.Projects.Models.Request.ListQuery",
+    "Deepgram.API.V1.Projects.Purchases.Request.ListQuery",
+    "Deepgram.API.V1.Projects.Request.GetQuery",
+    "Deepgram.API.V1.Projects.Request.Update",
+    "Deepgram.API.V1.Projects.Requests.Request.ListQuery",
+    "Deepgram.API.V1.Projects.Requests.Request.ListQuery.Deployment",
+    "Deepgram.API.V1.Projects.Requests.Request.ListQuery.Endpoint",
+    "Deepgram.API.V1.Projects.Requests.Request.ListQuery.Method",
+    "Deepgram.API.V1.Projects.Requests.Request.ListQuery.Status",
+    "Deepgram.API.V1.Projects.SelfHosted.Distribution.Credentials.Request.Create",
+    "Deepgram.API.V1.Projects.SelfHosted.Distribution.Credentials.Request.CreateQuery",
+    "Deepgram.API.V1.Projects.SelfHosted.Distribution.Credentials.Request.CreateQuery.Provider",
+    "Deepgram.API.V1.Projects.SelfHosted.Distribution.Credentials.Request.CreateQuery.Scopes",
+    "Deepgram.API.V1.Projects.Usage.Breakdown.Request.GetQuery",
+    "Deepgram.API.V1.Projects.Usage.Breakdown.Request.GetQuery.Deployment",
+    "Deepgram.API.V1.Projects.Usage.Breakdown.Request.GetQuery.Endpoint",
+    "Deepgram.API.V1.Projects.Usage.Breakdown.Request.GetQuery.Grouping",
+    "Deepgram.API.V1.Projects.Usage.Breakdown.Request.GetQuery.Method",
+    "Deepgram.API.V1.Projects.Usage.Fields.Request.ListQuery",
+    "Deepgram.API.V1.Projects.Usage.Request.GetQuery",
+    "Deepgram.API.V1.Projects.Usage.Request.GetQuery.Deployment",
+    "Deepgram.API.V1.Projects.Usage.Request.GetQuery.Endpoint",
+    "Deepgram.API.V1.Projects.Usage.Request.GetQuery.Method",
+    "Deepgram.API.V1.Read.Request.AnalyzeQuery",
+    "Deepgram.API.V1.Read.Request.AnalyzeQuery.CallbackMethod",
+    "Deepgram.API.V1.Read.Request.AnalyzeQuery.CustomIntentMode",
+    "Deepgram.API.V1.Read.Request.AnalyzeQuery.CustomTopicMode",
+    "Deepgram.API.V1.Speak.Request.Generate",
+    "Deepgram.API.V1.Speak.Request.GenerateQuery",
+    "Deepgram.API.V1.Speak.Request.GenerateQuery.CallbackMethod",
+    "Deepgram.API.V1.Speak.Request.GenerateQuery.Model",
+    "Deepgram.API.V2.Speak.Request.Generate",
+    "Deepgram.API.V2.Speak.Request.GenerateQuery",
+    "Deepgram.API.V2.Speak.Request.GenerateQuery.CallbackMethod",
+    "Deepgram.AgentThinkModelsV1ResponseModelsItems.Anthropic",
+    "Deepgram.AgentThinkModelsV1ResponseModelsItems.Anthropic.Id",
+    "Deepgram.AgentThinkModelsV1ResponseModelsItems.Anthropic.Provider",
+    "Deepgram.AgentThinkModelsV1ResponseModelsItems.AwsBedrock",
+    "Deepgram.AgentThinkModelsV1ResponseModelsItems.AwsBedrock.Provider",
+    "Deepgram.AgentThinkModelsV1ResponseModelsItems.DeepgramValue",
+    "Deepgram.AgentThinkModelsV1ResponseModelsItems.DeepgramValue.Id",
+    "Deepgram.AgentThinkModelsV1ResponseModelsItems.DeepgramValue.Provider",
+    "Deepgram.AgentThinkModelsV1ResponseModelsItems.Google",
+    "Deepgram.AgentThinkModelsV1ResponseModelsItems.Google.Id",
+    "Deepgram.AgentThinkModelsV1ResponseModelsItems.Google.Provider",
+    "Deepgram.AgentThinkModelsV1ResponseModelsItems.Groq",
+    "Deepgram.AgentThinkModelsV1ResponseModelsItems.Groq.Id",
+    "Deepgram.AgentThinkModelsV1ResponseModelsItems.Groq.Provider",
+    "Deepgram.AgentThinkModelsV1ResponseModelsItems.Nvidia",
+    "Deepgram.AgentThinkModelsV1ResponseModelsItems.Nvidia.Provider",
+    "Deepgram.AgentThinkModelsV1ResponseModelsItems.OpenAi",
+    "Deepgram.AgentThinkModelsV1ResponseModelsItems.OpenAi.Id",
+    "Deepgram.AgentThinkModelsV1ResponseModelsItems.OpenAi.Provider",
+    "Deepgram.ListBillingFieldsV1Response.Deployments",
+    "Deepgram.V1ListenPostParametersRedactForm.List",
+    "Deepgram.V1SpeakPostParametersBitRateForm.Choice",
+    "Deepgram.V2SpeakPostParametersBitRateForm.Choice"
+  ],
+  "operations": {
+    "DELETE /v1/projects/{project_id}": "v1.projects.delete(projectId:)",
+    "DELETE /v1/projects/{project_id}/agent-variables/{variable_id}": "v1.projects.agentVariables.delete(projectId:variableId:)",
+    "DELETE /v1/projects/{project_id}/agents/{agent_id}": "v1.projects.agents.delete(projectId:agentId:)",
+    "DELETE /v1/projects/{project_id}/invites/{email}": "v1.projects.invites.delete(projectId:email:)",
+    "DELETE /v1/projects/{project_id}/keys/{key_id}": "v1.projects.keys.delete(projectId:keyId:)",
+    "DELETE /v1/projects/{project_id}/leave": "v1.projects.leave.delete(projectId:)",
+    "DELETE /v1/projects/{project_id}/members/{member_id}": "v1.projects.members.delete(projectId:memberId:)",
+    "DELETE /v1/projects/{project_id}/self-hosted/distribution/credentials/{distribution_credentials_id}": "v1.projects.selfHosted.distribution.credentials.delete(projectId:distributionCredentialsId:)",
+    "GET /v1/agent/settings/think/models": "v1.agent.settings.think.models.list()",
+    "GET /v1/models": "v1.models.list(_:)",
+    "GET /v1/models/{model_id}": "v1.models.get(modelId:)",
+    "GET /v1/projects": "v1.projects.list()",
+    "GET /v1/projects/{project_id}": "v1.projects.get(projectId:_:)",
+    "GET /v1/projects/{project_id}/agent-variables": "v1.projects.agentVariables.list(projectId:)",
+    "GET /v1/projects/{project_id}/agent-variables/{variable_id}": "v1.projects.agentVariables.get(projectId:variableId:)",
+    "GET /v1/projects/{project_id}/agents": "v1.projects.agents.list(projectId:)",
+    "GET /v1/projects/{project_id}/agents/{agent_id}": "v1.projects.agents.get(projectId:agentId:)",
+    "GET /v1/projects/{project_id}/balances": "v1.projects.balances.list(projectId:)",
+    "GET /v1/projects/{project_id}/balances/{balance_id}": "v1.projects.balances.get(projectId:balanceId:)",
+    "GET /v1/projects/{project_id}/billing/breakdown": "v1.projects.billing.breakdown.get(projectId:_:)",
+    "GET /v1/projects/{project_id}/billing/fields": "v1.projects.billing.fields.list(projectId:_:)",
+    "GET /v1/projects/{project_id}/invites": "v1.projects.invites.list(projectId:)",
+    "GET /v1/projects/{project_id}/keys": "v1.projects.keys.list(projectId:_:)",
+    "GET /v1/projects/{project_id}/keys/{key_id}": "v1.projects.keys.get(projectId:keyId:)",
+    "GET /v1/projects/{project_id}/members": "v1.projects.members.list(projectId:)",
+    "GET /v1/projects/{project_id}/members/{member_id}/scopes": "v1.projects.members.scopes.list(projectId:memberId:)",
+    "GET /v1/projects/{project_id}/models": "v1.projects.models.list(projectId:_:)",
+    "GET /v1/projects/{project_id}/models/{model_id}": "v1.projects.models.get(projectId:modelId:)",
+    "GET /v1/projects/{project_id}/purchases": "v1.projects.purchases.list(projectId:_:)",
+    "GET /v1/projects/{project_id}/requests": "v1.projects.requests.list(projectId:_:)",
+    "GET /v1/projects/{project_id}/requests/{request_id}": "v1.projects.requests.get(projectId:requestId:)",
+    "GET /v1/projects/{project_id}/self-hosted/distribution/credentials": "v1.projects.selfHosted.distribution.credentials.list(projectId:)",
+    "GET /v1/projects/{project_id}/self-hosted/distribution/credentials/{distribution_credentials_id}": "v1.projects.selfHosted.distribution.credentials.get(projectId:distributionCredentialsId:)",
+    "GET /v1/projects/{project_id}/usage": "v1.projects.usage.get(projectId:_:)",
+    "GET /v1/projects/{project_id}/usage/breakdown": "v1.projects.usage.breakdown.get(projectId:_:)",
+    "GET /v1/projects/{project_id}/usage/fields": "v1.projects.usage.fields.list(projectId:_:)",
+    "PATCH /v1/projects/{project_id}": "v1.projects.update(projectId:_:)",
+    "PATCH /v1/projects/{project_id}/agent-variables/{variable_id}": "v1.projects.agentVariables.update(projectId:variableId:_:)",
+    "POST /v1/auth/grant": "v1.auth.grant.create(_:)",
+    "POST /v1/listen": "v1.listen.transcribeURL(_:_:)",
+    "POST /v1/listen#Content-Type=application/octet-stream": "v1.listen.transcribeFile(_:_:)",
+    "POST /v1/projects/{project_id}/agent-variables": "v1.projects.agentVariables.create(projectId:_:)",
+    "POST /v1/projects/{project_id}/agents": "v1.projects.agents.create(projectId:_:)",
+    "POST /v1/projects/{project_id}/invites": "v1.projects.invites.create(projectId:_:)",
+    "POST /v1/projects/{project_id}/keys": "v1.projects.keys.create(projectId:_:)",
+    "POST /v1/projects/{project_id}/self-hosted/distribution/credentials": "v1.projects.selfHosted.distribution.credentials.create(projectId:_:_:)",
+    "POST /v1/read": "v1.read.analyze(_:_:)",
+    "POST /v1/speak": "v1.speak.generate(_:_:)",
+    "POST /v2/speak": "v2.speak.generate(_:_:)",
+    "PUT /v1/projects/{project_id}/agents/{agent_id}": "v1.projects.agents.update(projectId:agentId:_:)",
+    "PUT /v1/projects/{project_id}/members/{member_id}/scopes": "v1.projects.members.scopes.update(projectId:memberId:_:)"
+  },
+  "types": {
+    "AgentConfigurationV1": "AgentConfigurationV1",
+    "AgentThinkModelsV1Response": "AgentThinkModelsV1Response",
+    "AgentThinkModelsV1ResponseModelsItems": "AgentThinkModelsV1ResponseModelsItems",
+    "AgentVariableV1": "AgentVariableV1",
+    "BillingBreakdownV1Response": "BillingBreakdownV1Response",
+    "BillingBreakdownV1ResponseResolution": "BillingBreakdownV1ResponseResolution",
+    "BillingBreakdownV1ResponseResultsItems": "BillingBreakdownV1ResponseResultsItems",
+    "BillingBreakdownV1ResponseResultsItemsGrouping": "BillingBreakdownV1ResponseResultsItemsGrouping",
+    "CreateAgentConfigurationV1Response": "CreateAgentConfigurationV1Response",
+    "CreateKeyV1Response": "CreateKeyV1Response",
+    "CreateProjectDistributionCredentialsV1Response": "CreateProjectDistributionCredentialsV1Response",
+    "CreateProjectDistributionCredentialsV1ResponseDistributionCredentials": "CreateProjectDistributionCredentialsV1ResponseDistributionCredentials",
+    "CreateProjectDistributionCredentialsV1ResponseMember": "CreateProjectDistributionCredentialsV1ResponseMember",
+    "CreateProjectInviteV1Response": "CreateProjectInviteV1Response",
+    "DeleteProjectInviteV1Response": "DeleteProjectInviteV1Response",
+    "DeleteProjectKeyV1Response": "DeleteProjectKeyV1Response",
+    "DeleteProjectMemberV1Response": "DeleteProjectMemberV1Response",
+    "DeleteProjectV1Response": "DeleteProjectV1Response",
+    "GetModelV1Response": "Model",
+    "GetModelV1Response0": "SpeechToTextModel",
+    "GetModelV1Response1": "TextToSpeechModel",
+    "GetModelV1ResponseOneOf1Metadata": "TextToSpeechModelMetadata",
+    "GetProjectBalanceV1Response": "GetProjectBalanceV1Response",
+    "GetProjectDistributionCredentialsV1Response": "GetProjectDistributionCredentialsV1Response",
+    "GetProjectDistributionCredentialsV1ResponseDistributionCredentials": "GetProjectDistributionCredentialsV1ResponseDistributionCredentials",
+    "GetProjectDistributionCredentialsV1ResponseMember": "GetProjectDistributionCredentialsV1ResponseMember",
+    "GetProjectKeyV1Response": "GetProjectKeyV1Response",
+    "GetProjectKeyV1ResponseItem": "GetProjectKeyV1ResponseItem",
+    "GetProjectKeyV1ResponseItemMember": "GetProjectKeyV1ResponseItemMember",
+    "GetProjectKeyV1ResponseItemMemberApiKey": "GetProjectKeyV1ResponseItemMemberApiKey",
+    "GetProjectRequestV1Response": "GetProjectRequestV1Response",
+    "GetProjectV1Response": "GetProjectV1Response",
+    "GrantV1Response": "GrantV1Response",
+    "LeaveProjectV1Response": "LeaveProjectV1Response",
+    "ListAgentConfigurationsV1Response": "ListAgentConfigurationsV1Response",
+    "ListAgentVariablesV1Response": "ListAgentVariablesV1Response",
+    "ListBillingFieldsV1Response": "ListBillingFieldsV1Response",
+    "ListModelsV1Response": "ListModelsV1Response",
+    "ListModelsV1ResponseSttModels": "ListModelsV1ResponseSttModels",
+    "ListModelsV1ResponseTtsModels": "ListModelsV1ResponseTtsModels",
+    "ListModelsV1ResponseTtsModelsMetadata": "ListModelsV1ResponseTtsModelsMetadata",
+    "ListProjectBalancesV1Response": "ListProjectBalancesV1Response",
+    "ListProjectBalancesV1ResponseBalancesItems": "ListProjectBalancesV1ResponseBalancesItems",
+    "ListProjectDistributionCredentialsV1Response": "ListProjectDistributionCredentialsV1Response",
+    "ListProjectDistributionCredentialsV1ResponseDistributionCredentialsItems": "ListProjectDistributionCredentialsV1ResponseDistributionCredentialsItems",
+    "ListProjectDistributionCredentialsV1ResponseDistributionCredentialsItemsDistributionCredentials": "ListProjectDistributionCredentialsV1ResponseDistributionCredentialsItemsDistributionCredentials",
+    "ListProjectDistributionCredentialsV1ResponseDistributionCredentialsItemsMember": "ListProjectDistributionCredentialsV1ResponseDistributionCredentialsItemsMember",
+    "ListProjectInvitesV1Response": "ListProjectInvitesV1Response",
+    "ListProjectInvitesV1ResponseInvitesItems": "ListProjectInvitesV1ResponseInvitesItems",
+    "ListProjectKeysV1Response": "ListProjectKeysV1Response",
+    "ListProjectKeysV1ResponseApiKeysItems": "ListProjectKeysV1ResponseApiKeysItems",
+    "ListProjectKeysV1ResponseApiKeysItemsApiKey": "ListProjectKeysV1ResponseApiKeysItemsApiKey",
+    "ListProjectKeysV1ResponseApiKeysItemsMember": "ListProjectKeysV1ResponseApiKeysItemsMember",
+    "ListProjectMemberScopesV1Response": "ListProjectMemberScopesV1Response",
+    "ListProjectMembersV1Response": "ListProjectMembersV1Response",
+    "ListProjectMembersV1ResponseMembersItems": "ListProjectMembersV1ResponseMembersItems",
+    "ListProjectPurchasesV1Response": "ListProjectPurchasesV1Response",
+    "ListProjectPurchasesV1ResponseOrdersItems": "ListProjectPurchasesV1ResponseOrdersItems",
+    "ListProjectRequestsV1Response": "ListProjectRequestsV1Response",
+    "ListProjectsV1Response": "ListProjectsV1Response",
+    "ListProjectsV1ResponseProjectsItems": "ListProjectsV1ResponseProjectsItems",
+    "ListenV1AcceptedResponse": "ListenV1AcceptedResponse",
+    "ListenV1Response": "ListenV1Response",
+    "ListenV1ResponseMetadata": "ListenV1ResponseMetadata",
+    "ListenV1ResponseMetadataDiarizeInfo": "ListenV1ResponseMetadataDiarizeInfo",
+    "ListenV1ResponseMetadataIntentsInfo": "ListenV1ResponseMetadataIntentsInfo",
+    "ListenV1ResponseMetadataSentimentInfo": "ListenV1ResponseMetadataSentimentInfo",
+    "ListenV1ResponseMetadataSummaryInfo": "ListenV1ResponseMetadataSummaryInfo",
+    "ListenV1ResponseMetadataTopicsInfo": "ListenV1ResponseMetadataTopicsInfo",
+    "ListenV1ResponseResults": "ListenV1ResponseResults",
+    "ListenV1ResponseResultsChannelsItems": "ListenV1ResponseResultsChannelsItems",
+    "ListenV1ResponseResultsChannelsItemsAlternativesItems": "ListenV1ResponseResultsChannelsItemsAlternativesItems",
+    "ListenV1ResponseResultsChannelsItemsAlternativesItemsEntitiesItems": "ListenV1ResponseResultsChannelsItemsAlternativesItemsEntitiesItems",
+    "ListenV1ResponseResultsChannelsItemsAlternativesItemsParagraphs": "ListenV1ResponseResultsChannelsItemsAlternativesItemsParagraphs",
+    "ListenV1ResponseResultsChannelsItemsAlternativesItemsParagraphsParagraphsItems": "ListenV1ResponseResultsChannelsItemsAlternativesItemsParagraphsParagraphsItems",
+    "ListenV1ResponseResultsChannelsItemsAlternativesItemsParagraphsParagraphsItemsSentencesItems": "ListenV1ResponseResultsChannelsItemsAlternativesItemsParagraphsParagraphsItemsSentencesItems",
+    "ListenV1ResponseResultsChannelsItemsAlternativesItemsSummariesItems": "ListenV1ResponseResultsChannelsItemsAlternativesItemsSummariesItems",
+    "ListenV1ResponseResultsChannelsItemsAlternativesItemsTopicsItems": "ListenV1ResponseResultsChannelsItemsAlternativesItemsTopicsItems",
+    "ListenV1ResponseResultsChannelsItemsAlternativesItemsWordsItems": "ListenV1ResponseResultsChannelsItemsAlternativesItemsWordsItems",
+    "ListenV1ResponseResultsChannelsItemsSearchItems": "ListenV1ResponseResultsChannelsItemsSearchItems",
+    "ListenV1ResponseResultsChannelsItemsSearchItemsHitsItems": "ListenV1ResponseResultsChannelsItemsSearchItemsHitsItems",
+    "ListenV1ResponseResultsSummary": "ListenV1ResponseResultsSummary",
+    "ListenV1ResponseResultsUtterancesItems": "ListenV1ResponseResultsUtterancesItems",
+    "ListenV1ResponseResultsUtterancesItemsWordsItems": "ListenV1ResponseResultsUtterancesItemsWordsItems",
+    "ProjectRequestResponse": "ProjectRequestResponse",
+    "ReadV1Request": "ReadV1Request",
+    "ReadV1RequestText": "ReadV1RequestText",
+    "ReadV1RequestUrl": "ReadV1RequestUrl",
+    "ReadV1Response": "ReadV1Response",
+    "ReadV1ResponseMetadata": "ReadV1ResponseMetadata",
+    "ReadV1ResponseMetadataMetadata": "ReadV1ResponseMetadataMetadata",
+    "ReadV1ResponseMetadataMetadataIntentsInfo": "ReadV1ResponseMetadataMetadataIntentsInfo",
+    "ReadV1ResponseMetadataMetadataSentimentInfo": "ReadV1ResponseMetadataMetadataSentimentInfo",
+    "ReadV1ResponseMetadataMetadataSummaryInfo": "ReadV1ResponseMetadataMetadataSummaryInfo",
+    "ReadV1ResponseMetadataMetadataTopicsInfo": "ReadV1ResponseMetadataMetadataTopicsInfo",
+    "ReadV1ResponseResults": "ReadV1ResponseResults",
+    "ReadV1ResponseResultsSummary": "ReadV1ResponseResultsSummary",
+    "ReadV1ResponseResultsSummaryResults": "ReadV1ResponseResultsSummaryResults",
+    "ReadV1ResponseResultsSummaryResultsSummary": "ReadV1ResponseResultsSummaryResultsSummary",
+    "SharedIntents": "SharedIntents",
+    "SharedIntentsSegmentsItems": "SharedIntentsSegmentsItems",
+    "SharedIntentsSegmentsItemsIntentsItems": "SharedIntentsSegmentsItemsIntentsItems",
+    "SharedSentiments": "SharedSentiments",
+    "SharedSentimentsAverage": "SharedSentimentsAverage",
+    "SharedSentimentsSegmentsItems": "SharedSentimentsSegmentsItems",
+    "SharedTopics": "SharedTopics",
+    "SharedTopicsSegmentsItems": "SharedTopicsSegmentsItems",
+    "SharedTopicsSegmentsItemsTopicsItems": "SharedTopicsSegmentsItemsTopicsItems",
+    "UpdateProjectMemberScopesV1Response": "UpdateProjectMemberScopesV1Response",
+    "UpdateProjectV1Response": "UpdateProjectV1Response",
+    "UsageBreakdownV1Response": "UsageBreakdownV1Response",
+    "UsageBreakdownV1ResponseResolution": "UsageBreakdownV1ResponseResolution",
+    "UsageBreakdownV1ResponseResultsItems": "UsageBreakdownV1ResponseResultsItems",
+    "UsageBreakdownV1ResponseResultsItemsGrouping": "UsageBreakdownV1ResponseResultsItemsGrouping",
+    "UsageFieldsV1Response": "UsageFieldsV1Response",
+    "UsageFieldsV1ResponseModelsItems": "UsageFieldsV1ResponseModelsItems",
+    "UsageV1Response": "UsageV1Response",
+    "UsageV1ResponseResolution": "UsageV1ResponseResolution",
+    "V1ListenPostParametersCustomIntent (Form)": "V1ListenPostParametersCustomIntentForm",
+    "V1ListenPostParametersCustomTopic (Form)": "V1ListenPostParametersCustomTopicForm",
+    "V1ListenPostParametersDetectLanguage (Form)": "V1ListenPostParametersDetectLanguageForm",
+    "V1ListenPostParametersExtra (Form)": "V1ListenPostParametersExtraForm",
+    "V1ListenPostParametersKeywords (Form)": "V1ListenPostParametersKeywordsForm",
+    "V1ListenPostParametersLanguageHint (Form)": "V1ListenPostParametersLanguageHintForm",
+    "V1ListenPostParametersRedact (Form)": "V1ListenPostParametersRedactForm",
+    "V1ListenPostParametersReplace (Form)": "V1ListenPostParametersReplaceForm",
+    "V1ListenPostParametersSearch (Form)": "V1ListenPostParametersSearchForm",
+    "V1ListenPostParametersSummarize (Form)": "V1ListenPostParametersSummarizeForm",
+    "V1ListenPostParametersTag (Form)": "V1ListenPostParametersTagForm",
+    "V1ReadPostParametersCustomIntent (Form)": "V1ReadPostParametersCustomIntentForm",
+    "V1ReadPostParametersCustomTopic (Form)": "V1ReadPostParametersCustomTopicForm",
+    "V1ReadPostParametersSummarize (Form)": "V1ReadPostParametersSummarizeForm",
+    "V1ReadPostParametersTag (Form)": "V1ReadPostParametersTagForm",
+    "V1SpeakPostParametersBitRate (Form)": "V1SpeakPostParametersBitRateForm",
+    "V1SpeakPostParametersTag (Form)": "V1SpeakPostParametersTagForm",
+    "V2SpeakPostParametersBitRate (Form)": "V2SpeakPostParametersBitRateForm",
+    "V2SpeakPostParametersTag (Form)": "V2SpeakPostParametersTagForm",
+    "listen_v1_media_transcribe_Response_200": "TranscriptionResponse"
+  }
+}
