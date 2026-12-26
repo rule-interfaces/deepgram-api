@@ -15,14 +15,14 @@ extension Deepgram.V1ListenPostParametersRedactForm {
     public static var fields: Deepgram.Choices<Self> {
         .init(
             read: { (node: Form.Node) throws(Form.Error) in
-                if let value = Deepgram.read(String.fields, node) { return .text(value) }
                 if let value = Deepgram.read(Form.Repeated(Deepgram.V1ListenPostParametersRedactForm.List.fields), node) { return .list(value) }
+                if let value = Deepgram.read(String.fields, node) { return .text(value) }
                 throw .shape(path: [], expected: "one of 2 forms")
             },
             write: { (value: Self, node: inout Form.Node) throws(Form.Error) in
                 switch value {
-                case .text(let value): try String.fields.serialize(value, into: &node)
                 case .list(let value): try Form.Repeated(Deepgram.V1ListenPostParametersRedactForm.List.fields).serialize(value, into: &node)
+                case .text(let value): try String.fields.serialize(value, into: &node)
                 }
             }
         )
