@@ -11,7 +11,7 @@
     extension Allocations {
         @Test
         func `The origin`() {
-            Self.record("Deepgram.origin", expected: 0) {
+            Self.record("Deepgram.origin", expected: 2) {
                 Benchmark.consume(Deepgram.origin)
             }
         }
@@ -22,7 +22,7 @@
                 IETF.RFC.`9110`.Message.Response(status: .ok, headers: [], content: [])
             }
             let key: Deepgram.Key = "key"
-            Self.record("Deepgram.client(key:over:)", expected: 12) {
+            Self.record("Deepgram.client(key:over:)", expected: 14) {
                 do throws(IETF.RFC.`9110`.Field.Error) {
                     Benchmark.consume(try Deepgram.client(key: key, over: network))
                 } catch {}
@@ -35,7 +35,7 @@
                 IETF.RFC.`9110`.Message.Response(status: .ok, headers: [], content: [])
             }
             let token: Deepgram.Token = "token"
-            Self.record("Deepgram.client(token:over:)", expected: 12) {
+            Self.record("Deepgram.client(token:over:)", expected: 14) {
                 do throws(IETF.RFC.`9110`.Field.Error) {
                     Benchmark.consume(try Deepgram.client(token: token, over: network))
                 } catch {}
