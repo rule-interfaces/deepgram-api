@@ -1,34 +1,20 @@
 import Coder_Macros
 public import JSON
 public import JSON_Macros
+import Product_Macro
 
 extension Deepgram.Failure {
     @Coded(keys: .snake, nulls: .omitted)
+    @Memberwise
     @frozen public struct Explanation: JSON.Coded, Hashable, Sendable {
         @Named("err_code")
-        public var name: String?
+        public var name: String? = nil
         @Named("err_msg")
-        public var msg: String?
+        public var msg: String? = nil
         public var category: String?
         public var message: String?
         public var details: String?
         public var requestId: String?
-
-        public init(
-            name: String? = nil,
-            msg: String? = nil,
-            category: String? = nil,
-            message: String? = nil,
-            details: String? = nil,
-            requestId: String? = nil
-        ) {
-            self.name = name
-            self.msg = msg
-            self.category = category
-            self.message = message
-            self.details = details
-            self.requestId = requestId
-        }
     }
 }
 

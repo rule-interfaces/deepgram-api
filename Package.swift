@@ -21,6 +21,7 @@ let package = Package(
         .trait(name: "Generator", description: "Deepgram Generator: writes the Generated folders from the pinned description"),
     ],
     dependencies: [
+        .package(url: "https://github.com/rule-codes/product", branch: "main", traits: ["Macro"]),
         .package(url: "https://github.com/rule-codes/interface", branch: "main"),
         .package(url: "https://github.com/rule-codes/http", branch: "main"),
         .package(url: "https://github.com/rule-codes/http-router", branch: "main", traits: ["Either", "Form", "Interface", "JSON"]),
@@ -66,6 +67,7 @@ let package = Package(
                 .product(name: "JSON IETF RFC 3986", package: "json"),
                 .product(name: "JSON IETF RFC 9562", package: "json"),
                 .product(name: "JSON Macros", package: "json"),
+                .product(name: "Product Macro", package: "product"),
             ]
         ),
         .target(
