@@ -73,4 +73,11 @@ extension `Deepgram.API Tests` {
         #expect(grant.accessToken == "jwt")
         #expect(grant.expiresIn == 30)
     }
+
+    @Test
+    func `a key and a token from text are those written as literals`() {
+        let text = "secret"
+        #expect(Deepgram.Key(text) == "secret")
+        #expect(Deepgram.Token(text) == "secret")
+    }
 }
