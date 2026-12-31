@@ -1,13 +1,12 @@
 # Notice
 
-`openapi.yml` in this folder is Deepgram's description of the Deepgram API, copied from
-https://github.com/deepgram/deepgram-api-specs at commit `f7d4218e6156ba0675e36f74d708bc5c143fa9fa`, where it has the
-same name. It was copied on 26 December 2026; it was then still the newest version there.
+`openapi.yml` in this folder is Deepgram's description of the Deepgram API, copied unchanged from
+https://github.com/deepgram/deepgram-api-specs, where it has the same name on `main`. The weekly update (`.github/workflows/update.yml`) copies it again, from the address
+in `source.json`, so the history of the file says when its copy was made.
 
 Copyright Deepgram. It is licensed under the Creative Commons Attribution 4.0 International licence
-(https://creativecommons.org/licenses/by/4.0/), the text of which is in `LICENSE`, unchanged from that commit.
-
-The file was not changed: it is byte-identical to the one at that commit.
+(https://creativecommons.org/licenses/by/4.0/), the text of which is in `LICENSE`, unchanged from there;
+the update stops when that text changes.
 
 ## What was changed for the generated code
 
