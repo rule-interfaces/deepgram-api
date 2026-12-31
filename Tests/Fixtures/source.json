@@ -1,0 +1,11 @@
+[
+  {
+    "url": "https://raw.githubusercontent.com/deepgram/deepgram-api-specs/main/openapi.yml",
+    "file": "Tests/Fixtures/openapi.yml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/deepgram/deepgram-api-specs/main/LICENSE",
+    "file": "Tests/Fixtures/LICENSE",
+    "unchanged": true
+  }
+]
