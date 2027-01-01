@@ -42,13 +42,13 @@ extension Deepgram.Failure.Refusal: Coding {
             buffer.content = nil
             return
         }
-        var text: [UInt8] = []
+        let text: [Byte]
         do throws(JSON.Error) {
-            try Deepgram.Failure.Explanation.coder.serialize(Deepgram.Failure.Explanation(name: code, msg: reason), into: &text)
+            text = try Deepgram.Failure.Explanation.coder.serialize(Deepgram.Failure.Explanation(name: code, msg: reason))
         } catch {
             throw .unprintable
         }
-        buffer.content = text.map(Byte.init(bitPattern:))
+        buffer.content = text
     }
 }
 
