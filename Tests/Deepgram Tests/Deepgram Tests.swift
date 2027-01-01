@@ -38,7 +38,7 @@
         @Test
         func `a transcription of an address sends a whole request, with the key`() async throws {
             let request = try await Self.sent { deepgram in
-                _ = try await deepgram.v1.listen.transcribeURL(.init(smartFormat: true), .init(url: .init(text: "https://example.com/a.wav")))
+                _ = try await deepgram.v1.listen.transcribeURL(url: .init(text: "https://example.com/a.wav"), smartFormat: true)
             }
 
             #expect(request.method == .post)

@@ -18,7 +18,7 @@ extension Deepgram {
 
 extension Deepgram {
     public static func has(_ json: JSON, _ keys: [String]) -> Bool {
-        let present = Set((json.object ?? []).map(\.key))
+        let present = Swift.Set((json.object ?? []).map(\.key))
         return keys.allSatisfy(present.contains)
     }
 }

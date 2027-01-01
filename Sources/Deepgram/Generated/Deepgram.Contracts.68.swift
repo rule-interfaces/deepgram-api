@@ -17,9 +17,13 @@ extension Deepgram.Path.V1.Project.SelfHosted.Distribution.Credentials {
     }
 
     public func create(
-        _ query: DeepgramContracts.API.V1.Projects.SelfHosted.Distribution.Credentials.Request.CreateQuery,
-        _ request: DeepgramContracts.API.V1.Projects.SelfHosted.Distribution.Credentials.Request.Create
+        scopes: [DeepgramContracts.API.V1.Projects.SelfHosted.Distribution.Credentials.Request.CreateQuery.Scopes]? = nil,
+        comment: String? = nil
     ) async throws(Deepgram.Failure) -> Deepgram.CreateProjectDistributionCredentialsV1Response {
-        try await self.contract.v1.projects.selfHosted.distribution.credentials.create(projectId: self.projectId, query, request)
+        try await self.contract.v1.projects.selfHosted.distribution.credentials.create(
+            projectId: self.projectId,
+            DeepgramContracts.API.V1.Projects.SelfHosted.Distribution.Credentials.Request.CreateQuery(scopes: scopes),
+            DeepgramContracts.API.V1.Projects.SelfHosted.Distribution.Credentials.Request.Create(comment: comment)
+        )
     }
 }

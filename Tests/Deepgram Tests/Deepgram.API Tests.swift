@@ -27,7 +27,7 @@ extension `Deepgram.API Tests` {
     func `the reply of speech is given as the audio's bytes`() async throws {
         let deepgram = Self.answering(.ok, "RIFF")
 
-        #expect(try await Self.text(deepgram.v1.speak.generate(.init(), .init(text: "Hello"))) == "RIFF")
+        #expect(try await Self.text(deepgram.v1.speak.generate(text: "Hello")) == "RIFF")
     }
 
     @Test

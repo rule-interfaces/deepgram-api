@@ -55,6 +55,7 @@ let package = Package(
                 .product(name: "Coder Macros", package: "coder"),
                 .product(name: "Email", package: "email"),
                 .product(name: "Email JSON", package: "email"),
+                .product(name: "Form", package: "form"),
                 .product(name: "HTTP", package: "http"),
                 .product(name: "HTTP Router", package: "http-router"),
                 .product(name: "HTTP Router Interface", package: "http-router"),

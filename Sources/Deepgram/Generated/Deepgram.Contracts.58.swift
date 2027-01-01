@@ -14,6 +14,7 @@ extension Deepgram.Path.V1.Project {
 }
 
 extension Deepgram.Path.V1.Project.Usage {
+    @available(*, deprecated, message: "The description marks this call as deprecated.")
     public func get(
         start: Coder::Coder.Text<IETF.RFC.`3339`.FullDate>? = nil,
         end: Coder::Coder.Text<IETF.RFC.`3339`.FullDate>? = nil,
