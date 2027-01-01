@@ -1,3 +1,4 @@
+public import Deepgram_Types
 public import IETF_RFC_9110
 
 extension Deepgram {

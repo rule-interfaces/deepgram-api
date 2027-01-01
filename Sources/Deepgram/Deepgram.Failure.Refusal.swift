@@ -1,5 +1,6 @@
 import Byte
 public import Coder
+public import Deepgram_Types
 public import HTTP
 public import HTTP_Router
 public import IETF_RFC_9110

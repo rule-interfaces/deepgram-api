@@ -1,4 +1,5 @@
 import Coder_Macros
+public import Deepgram_Types
 public import JSON
 public import JSON_Macros
 import Product_Macro

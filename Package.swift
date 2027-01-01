@@ -50,25 +50,18 @@ let package = Package(
         .target(
             name: "Deepgram Types",
             dependencies: [
-                .product(name: "Byte", package: "byte"),
                 .product(name: "Coder", package: "coder"),
-                .product(name: "Coder Macros", package: "coder"),
                 .product(name: "Email", package: "email"),
                 .product(name: "Email JSON", package: "email"),
                 .product(name: "Form", package: "form"),
-                .product(name: "HTTP", package: "http"),
-                .product(name: "HTTP Router", package: "http-router"),
-                .product(name: "HTTP Router Interface", package: "http-router"),
                 .product(name: "IETF RFC 3339", package: "ietf-rfc-3339"),
                 .product(name: "IETF RFC 3986", package: "ietf-rfc-3986"),
-                .product(name: "IETF RFC 9110", package: "ietf-rfc-9110"),
                 .product(name: "IETF RFC 9562", package: "ietf-rfc-9562"),
                 .product(name: "JSON", package: "json"),
                 .product(name: "JSON IETF RFC 3339", package: "json"),
                 .product(name: "JSON IETF RFC 3986", package: "json"),
                 .product(name: "JSON IETF RFC 9562", package: "json"),
                 .product(name: "JSON Macros", package: "json"),
-                .product(name: "Product Macro", package: "product"),
             ]
         ),
         .target(
@@ -96,6 +89,7 @@ let package = Package(
                 .product(name: "JSON IETF RFC 3339", package: "json"),
                 .product(name: "JSON IETF RFC 3986", package: "json"),
                 .product(name: "JSON Macros", package: "json"),
+                .product(name: "Product Macro", package: "product"),
             ]
         ),
         .target(
