@@ -7,7 +7,7 @@ import Product_Macro
 extension Deepgram.Failure {
     @Coded(keys: .snake, nulls: .omitted)
     @Memberwise
-    @frozen public struct Explanation: JSON.Coded, Hashable, Sendable {
+    @frozen public struct Explanation: JSON.Coded, Hashable {
         @Named("err_code")
         public var name: String? = nil
         @Named("err_msg")

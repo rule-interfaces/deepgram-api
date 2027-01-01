@@ -7,7 +7,7 @@ public import IETF_RFC_9110
 import JSON
 
 extension Deepgram.Failure {
-    @frozen public struct Refusal: Sendable {
+    @frozen public struct Refusal {
         public init() {}
     }
 }

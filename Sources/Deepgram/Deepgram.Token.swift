@@ -1,5 +1,5 @@
 extension Deepgram {
-    @frozen public struct Token: RawRepresentable, Hashable, Sendable {
+    @frozen public struct Token: RawRepresentable, Hashable {
         public let rawValue: String
 
         public init(rawValue: String) {
