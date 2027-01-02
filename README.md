@@ -39,6 +39,10 @@ Module `Tagged` here has the same name as the one of pointfreeco/swift-tagged; t
 
 `.product(name: "Tagged", package: "swift-tagged", moduleAliases: ["Tagged": "PointFreeTagged"])`
 
+## Start
+
+`swift run --traits Generator "Deepgram Generator" generate --description Tests/Fixtures/openapi.yml` writes the code again, and `coverage` in the place of `generate` lists what is missing.
+
 ## Products
 
 - `Deepgram` (library)
@@ -591,5 +595,3 @@ Module `Tagged` here has the same name as the one of pointfreeco/swift-tagged; t
 ## Notice
 
 `Tests/Fixtures/openapi.yml` is the [description of the Deepgram API by Deepgram](https://github.com/deepgram/deepgram-api-specs/blob/f7d4218e6156ba0675e36f74d708bc5c143fa9fa/openapi.yml), copied unchanged and licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The generated code under `Sources` is adapted from it and stays under that licence's conditions: name Deepgram, link the source and the licence, and say what was changed. It was changed in this way: speech calls give the audio's bytes, a file can be sent to `/v1/listen` as its bytes, and some calls, path steps and types have other names. `Tests/Fixtures/NOTICE.md` lists each change. The licences of this package cover only what we add. This package is independent of Deepgram, which neither makes nor endorses it.
-
-`swift run --traits Generator "Deepgram Generator" generate --description Tests/Fixtures/openapi.yml` writes the code again, and `coverage` in the place of `generate` lists what is missing.
