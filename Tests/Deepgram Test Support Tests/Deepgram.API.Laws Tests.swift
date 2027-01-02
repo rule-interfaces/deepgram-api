@@ -10,7 +10,7 @@ extension `Deepgram.API.Laws Tests` {
         let call: Deepgram.API.Call = .v1(.projects(.delete(.init(projectId: "p1"))))
         let api = Deepgram.API(sending: { request in
             guard request.target.reference == "/v1/projects/p1" else { return HTTP.Router.Response(status: .notFound) }
-            return HTTP.Router.Response(status: .ok, headers: [], content: #"{"message":"deleted"}"#.utf8.map(Byte.init(bitPattern:)))
+            return HTTP.Router.Response(status: .ok, headers: [], content: [Byte](utf8: #"{"message":"deleted"}"#))
         })
 
         #expect(try Deepgram.API.router.request(for: call).target.reference == "/v1/projects/p1")

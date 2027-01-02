@@ -12,13 +12,13 @@ import Testing
 
 extension `Deepgram.API Tests` {
     static func text(_ content: [Byte]?) -> Swift.String {
-        Swift::String(decoding: (content ?? []).map(\.bitPattern), as: UTF8.self)
+        Swift::String(decoding: content ?? [], as: UTF8.self)
     }
 
     static func answering(_ status: IETF.RFC.`9110`.Status, _ body: Swift.String) -> Deepgram.Path {
         Deepgram.Path(
             Deepgram.API(sending: { _ in
-                HTTP.Router.Response(status: status, headers: [], content: body.utf8.map(Byte.init(bitPattern:)))
+                HTTP.Router.Response(status: status, headers: [], content: [Byte](utf8: body))
             })
         )
     }
@@ -33,7 +33,7 @@ extension `Deepgram.API Tests` {
     @Test
     func `a transcript and an accepted callback are told apart`() async throws {
         let accepted = Self.answering(.ok, #"{"request_id":"2c4d1f44-4f7b-4b2f-9f6e-7b5b4f5a1234"}"#)
-        let reply = try await accepted.v1.listen.transcribeFile(.init(callback: "https://example.com"), "RIFF".utf8.map(Byte.init(bitPattern:)))
+        let reply = try await accepted.v1.listen.transcribeFile(.init(callback: "https://example.com"), [Byte](utf8: "RIFF"))
 
         guard case .listenV1AcceptedResponse = reply else {
             Issue.record("read as a transcript")

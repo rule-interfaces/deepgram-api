@@ -32,7 +32,7 @@
         }
 
         private static func text(_ content: [Byte]?) -> Swift.String {
-            Swift::String(decoding: (content ?? []).map(\.bitPattern), as: UTF8.self)
+            Swift::String(decoding: content ?? [], as: UTF8.self)
         }
 
         @Test
@@ -51,7 +51,7 @@
         @Test
         func `a transcription of a file sends its bytes, with one content type`() async throws {
             let request = try await Self.sent { deepgram in
-                _ = try await deepgram.v1.listen.transcribeFile(.init(), "RIFF".utf8.map(Byte.init(bitPattern:)))
+                _ = try await deepgram.v1.listen.transcribeFile(.init(), [Byte](utf8: "RIFF"))
             }
 
             #expect(request.method == .post)
